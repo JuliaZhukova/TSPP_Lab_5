@@ -84,7 +84,7 @@ namespace RPG_Battle_Lab4
 
                 if (action == "1")
                 {
-                    Console.WriteLine("\nОберіть тип атаки: 1-Фізична, 2-Магія, 3-Отрута");
+                    Console.WriteLine("\nОберіть тип атаки");
                     string type = Console.ReadLine();
                     IAttack strategy = type switch
                     {
