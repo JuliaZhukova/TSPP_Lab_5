@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\uliaz\\OneDrive\\Desktop\\Lab_4TSPP\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{1229A234-84A3-4A98-8DD9-731E0A8C937A}|Lab_4TSPP\\Lab_4TSPP.csproj|c:\\users\\uliaz\\onedrive\\desktop\\lab_4tspp\\lab_4tspp\\filename.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1229A234-84A3-4A98-8DD9-731E0A8C937A}|Lab_4TSPP\\Lab_4TSPP.csproj|solutionrelative:lab_4tspp\\filename.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{1229A234-84A3-4A98-8DD9-731E0A8C937A}|Lab_4TSPP\\Lab_4TSPP.csproj|c:\\users\\uliaz\\onedrive\\desktop\\lab_4tspp\\lab_4tspp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1229A234-84A3-4A98-8DD9-731E0A8C937A}|Lab_4TSPP\\Lab_4TSPP.csproj|solutionrelative:lab_4tspp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -19,12 +23,25 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "FileName.cs",
+              "DocumentMoniker": "C:\\Users\\uliaz\\OneDrive\\Desktop\\Lab_4TSPP\\Lab_4TSPP\\FileName.cs",
+              "RelativeDocumentMoniker": "Lab_4TSPP\\FileName.cs",
+              "ToolTip": "C:\\Users\\uliaz\\OneDrive\\Desktop\\Lab_4TSPP\\Lab_4TSPP\\FileName.cs",
+              "RelativeToolTip": "Lab_4TSPP\\FileName.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T18:38:44.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\uliaz\\OneDrive\\Desktop\\Lab_4TSPP\\Lab_4TSPP\\Program.cs",
               "RelativeDocumentMoniker": "Lab_4TSPP\\Program.cs",
               "ToolTip": "C:\\Users\\uliaz\\OneDrive\\Desktop\\Lab_4TSPP\\Lab_4TSPP\\Program.cs",
               "RelativeToolTip": "Lab_4TSPP\\Program.cs",
-              "ViewState": "AgIAAHIAAAAAAAAAAAAAAHIAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAF4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-11T18:32:37.312Z",
               "EditorCaption": ""

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Lab_4TSPP")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+80477aecdcfc3637b753c9a621358967cb687672")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4e8a68de76d42bf051be123eca7814cb4c522b6b")]
 [assembly: System.Reflection.AssemblyProductAttribute("Lab_4TSPP")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Lab_4TSPP")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
